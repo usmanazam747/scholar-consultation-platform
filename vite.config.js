@@ -6,5 +6,6 @@ export default defineConfig({
   server: {
     port: parseInt(process.env.PORT || '5173'),
     host: true,
+    strictPort: false,
   },
 })
